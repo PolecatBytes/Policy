@@ -1,33 +1,57 @@
 Terms & Conditions
 
-By downloading or using the app, these terms will automatically apply to you – you should make sure therefore that you read them carefully before using the app. You’re not allowed to copy or modify the app, any part of the app, or our trademarks in any way. You’re not allowed to attempt to extract the source code of the app, and you also shouldn’t try to translate the app into other languages or make derivative versions. The app itself, and all the trademarks, copyright, database rights, and other intellectual property rights related to it, still belong to PolecatBytes.
+By downloading or using the Toybox Touchdown app (the “App”), these Terms & Conditions automatically apply to you—please read them carefully before using the App.
 
-PolecatBytes is committed to ensuring that the app is as useful and efficient as possible. For that reason, we reserve the right to make changes to the app or to charge for its services, at any time and for any reason. We will never charge you for the app or its services without making it very clear to you exactly what you’re paying for.
+Intellectual Property
 
-The Jungle Swing app stores and processes personal data that you have provided to us, to provide our Service. It’s your responsibility to keep your phone and access to the app secure. We therefore recommend that you do not jailbreak or root your phone, which is the process of removing software restrictions and limitations imposed by the official operating system of your device. It could make your phone vulnerable to malware/viruses/malicious programs, compromise your phone’s security features and it could mean that the Jungle Swing app won’t work properly or at all.
+You are not allowed to copy or modify the App, any part of the App, or our trademarks in any way. You are not allowed to attempt to extract the source code of the App, translate the App into other languages, or create derivative versions. The App itself, and all trademarks, copyrights, database rights, and other intellectual property rights related to it, remain the property of PolecatBytes.
 
-The app does use third-party services that declare their Terms and Conditions.
+Service Changes & Availability
 
-Link to Terms and Conditions of third-party service providers used by the app
+PolecatBytes is committed to ensuring that the App is as useful and enjoyable as possible. For that reason, we reserve the right to make changes to the App, modify or rebalance features and virtual items, or charge for optional services at any time. We will never charge you for the App or its optional features without making it clear to you in advance exactly what you are paying for.
 
-Google Play Services
+In-App Purchases & Virtual Items
+
+The App offers optional one-time in-app purchases, which may include non-consumable items (such as removing forced interstitial ads, cosmetic kits, or supporter bundles) and consumable items (such as campaign level unlocks or bonus Toybox Mystery Capsules), as well as virtual currency (“Toybox Coins”) and virtual items earned through gameplay.
+
+Payment Processing: All in-app purchases are processed through Google Play (or the applicable platform app store), not directly by PolecatBytes. Purchases are subject to the terms, conditions, and payment policies of Google Play.
+License, Not Ownership: All virtual currency, cosmetic kits, rockets, upgrades, gadgets, level unlocks, and other virtual items are licensed to you on a limited, personal, non-transferable, non-sublicensable, and revocable basis for use solely within the App. Virtual items and currency have no real-world monetary value, cannot be redeemed for cash or anything of monetary value, and may not be sold, traded, or transferred outside the App.
+Non-Consumables & Restoring Purchases: Non-consumable purchases (such as Remove Forced Ads, Cosmetic Kits, and the Supporter Pack) are tied to your Google Play account and can be restored on compatible devices signed into the same account using the in-app Restore Purchases option. Please note that removing forced ads disables mandatory interstitial ads, while optional rewarded video ads remain available if you choose to watch them for in-game rewards.
+Consumables & Local Save Data: Consumable purchases (such as level-pack unlocks and bonus Mystery Capsules) are delivered immediately upon purchase and cannot be restored once consumed. Because game progress and inventory are stored locally on your device, uninstalling the App, clearing app data, or switching devices may result in the permanent loss of locally stored progress, virtual currency, and consumed items.
+Randomized Virtual Items: Certain optional items, such as Toybox Mystery Capsules, grant randomized virtual rewards. Eligible cosmetic rewards do not drop duplicates, and paid capsule purchases are automatically disabled once all eligible capsule items have been collected. Drop probabilities are disclosed within the App prior to purchase.
+Refunds & Statutory Rights: Except as required by applicable mandatory consumer protection law or Google Play’s refund policies, all in-app purchases are final and non-refundable. To request a refund, please use Google Play’s refund process. Nothing in these Terms limits any statutory rights you may have under the laws of your country of residence.
+Minors: If you are under the legal age of majority in your jurisdiction, you may only make in-app purchases with the consent and supervision of a parent or legal guardian. We assume that anyone completing a purchase has the necessary authorization from the account holder and bill payer.
+Pricing & Content Adjustments: Prices are displayed in your local currency by Google Play prior to purchase and may change at any time. To the extent permitted by applicable law, PolecatBytes reserves the right to modify, rebalance, or discontinue virtual items or game features at any time.
+Security & Personal Data
+
+The Toybox Touchdown app processes data as described in our Privacy Policy to provide the Service, display ads, and fulfill in-app purchases. It is your responsibility to keep your device and access to the App secure. We recommend that you do not root or jailbreak your device, as removing official operating system restrictions can expose your device to malware or security risks and may cause the App, ads, or in-app purchases to malfunction.
+
+Third-Party Services
+
+The App uses third-party services that declare their own Terms and Conditions:
+
+Google Play Services (including Google Play Billing)
 AdMob
-You should be aware that there are certain things that PolecatBytes will not take responsibility for. Certain functions of the app will require the app to have an active internet connection. The connection can be Wi-Fi or provided by your mobile network provider, but PolecatBytes cannot take responsibility for the app not working at full functionality if you don’t have access to Wi-Fi, and you don’t have any of your data allowance left.
+Internet Connection, Mobile Charges & Device Responsibility
 
-If you’re using the app outside of an area with Wi-Fi, you should remember that the terms of the agreement with your mobile network provider will still apply. As a result, you may be charged by your mobile provider for the cost of data for the duration of the connection while accessing the app, or other third-party charges. In using the app, you’re accepting responsibility for any such charges, including roaming data charges if you use the app outside of your home territory (i.e. region or country) without turning off data roaming. If you are not the bill payer for the device on which you’re using the app, please be aware that we assume that you have received permission from the bill payer for using the app.
+Certain functions of the App—including displaying advertisements, restoring or completing in-app purchases, and managing ad privacy preferences—require an active internet connection (Wi-Fi or mobile data). PolecatBytes cannot take responsibility for those features not working at full functionality if you do not have an active internet connection or have exhausted your data allowance.
 
-Along the same lines, PolecatBytes cannot always take responsibility for the way you use the app i.e. You need to make sure that your device stays charged – if it runs out of battery and you can’t turn it on to avail the Service, PolecatBytes cannot accept responsibility.
+If you use the App outside of a Wi-Fi area, your mobile network provider’s agreement still applies, and you may be charged for data usage or roaming charges. By using the App, you accept responsibility for any such charges. If you are not the bill payer for the device, we assume you have received permission from the bill payer to use the App. Similarly, PolecatBytes cannot take responsibility if your device runs out of battery or otherwise cannot access the App.
 
-With respect to PolecatBytes’s responsibility for your use of the app, when you’re using the app, it’s important to bear in mind that although we endeavor to ensure that it is updated and correct at all times, we do rely on third parties to provide information to us so that we can make it available to you. PolecatBytes accepts no liability for any loss, direct or indirect, you experience as a result of relying wholly on this functionality of the app.
+Limitation of Liability
 
-At some point, we may wish to update the app. The app is currently available on Android – the requirements for the system(and for any additional systems we decide to extend the availability of the app to) may change, and you’ll need to download the updates if you want to keep using the app. PolecatBytes does not promise that it will always update the app so that it is relevant to you and/or works with the Android version that you have installed on your device. However, you promise to always accept updates to the application when offered to you, We may also wish to stop providing the app, and may terminate use of it at any time without giving notice of termination to you. Unless we tell you otherwise, upon any termination, (a) the rights and licenses granted to you in these terms will end; (b) you must stop using the app, and (if needed) delete it from your device.
+Although PolecatBytes endeavors to ensure the App is updated and functions properly, we rely on third parties (such as platform stores and ad networks) for certain services and information. To the maximum extent permitted by applicable law, PolecatBytes accepts no liability for any indirect, incidental, or consequential loss arising from your use of, or inability to use, the App. Nothing in these Terms excludes or limits liability that cannot legally be excluded or limited under applicable law.
 
-Changes to This Terms and Conditions
+Updates & Termination
 
-We may update our Terms and Conditions from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Terms and Conditions on this page.
+The App is currently available on Android. System requirements (and requirements for any additional platforms we may support in the future) may change, and you may need to download updates to continue using the App. PolecatBytes does not guarantee that the App will always remain compatible with every Android version or device. We may also discontinue the App or stop providing updates at any time. Upon termination of your right to use the App, (a) the rights and licenses granted to you under these Terms will end, and (b) you must stop using the App and, if needed, delete it from your device.
 
-These terms and conditions are effective as of 2024-02-02
+Changes to These Terms & Conditions
+
+We may update these Terms & Conditions from time to time. You are advised to review this page periodically for any changes. We will notify you of any changes by posting the updated Terms & Conditions on this page with a revised effective date.
+
+These Terms & Conditions are effective as of 2026-12-22.
 
 Contact Us
 
-If you have any questions or suggestions about our Terms and Conditions, do not hesitate to contact us at polecat.bytes@gmail.com.
+If you have any questions or suggestions about these Terms & Conditions, please contact us at polecat.bytes@gmail.com.
